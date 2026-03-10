@@ -12,11 +12,17 @@ background:black;
 margin-top:20px;
 }
 
+#searchResults{
+display:grid;
+grid-template-columns:repeat(auto-fill,minmax(220px,1fr));
+gap:12px;
+margin-top:20px;
+}
+
 .video-card{
 cursor:pointer;
 background:#222;
 padding:10px;
-margin:10px;
 border-radius:8px;
 }
 

@@ -18,9 +18,7 @@ playlist.forEach(v=>{
 
 container.innerHTML+=`
 <div onclick="loadVideo('${v.videoId}')">
-
 ${v.title}
-
 </div>
 `;
 

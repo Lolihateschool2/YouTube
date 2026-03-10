@@ -1,12 +1,8 @@
-const API_KEY="PUT_YOUR_API_KEY_HERE";
-
 async function searchYouTube(){
 
 const query=document.getElementById("searchInput").value;
 
-const res=await fetch(
-`https://www.googleapis.com/youtube/v3/search?part=snippet&type=video&q=${query}&maxResults=8&key=${API_KEY}`
-);
+const res=await fetch(`/search?q=${query}`);
 
 const data=await res.json();
 
